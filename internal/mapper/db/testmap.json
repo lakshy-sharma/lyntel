@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "description": "Lynis test ID → CVE/keyword mapping for lyntel",
+    "version": "1.0.0"
+  },
+  "tests": {
+    "SSH-7408": {
+      "title": "SSH hardening",
+      "description": "Weak SSH daemon configuration.",
+      "keywords": ["openssh AllowTcpForwarding", "ssh brute force"],
+      "cves": ["CVE-2023-38408", "CVE-2023-51385"],
+      "references": ["https://nvd.nist.gov/vuln/detail/CVE-2023-38408"],
+      "severity_hint": "HIGH"
+    },
+    "AUTH-9252": {
+      "title": "sudoers configuration",
+      "description": "Misconfigured sudoers allows privilege escalation.",
+      "keywords": ["sudo privilege escalation"],
+      "cves": ["CVE-2021-3156", "CVE-2019-14287"],
+      "references": ["https://nvd.nist.gov/vuln/detail/CVE-2021-3156"],
+      "severity_hint": "CRITICAL"
+    },
+    "KRNL-6000": {
+      "title": "Kernel sysctl parameters",
+      "description": "Unsafe sysctl values expose the host.",
+      "keywords": ["kernel sysctl ptrace_scope"],
+      "cves": ["CVE-2022-0847", "CVE-2016-5195"],
+      "references": ["https://nvd.nist.gov/vuln/detail/CVE-2022-0847"],
+      "severity_hint": "HIGH"
+    }
+  }
+}
